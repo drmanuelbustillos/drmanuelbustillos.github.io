@@ -457,6 +457,15 @@ details p a{color:var(--verde);font-weight:600;text-underline-offset:4px;text-de
 .pie-enlaces{display:flex;flex-wrap:wrap;gap:4px 20px;margin:10px 0 6px}
 .pie-enlaces a{color:var(--papel);text-underline-offset:4px;min-height:40px;display:inline-flex;align-items:center}
 @media (hover:hover) and (pointer:fine){.momento a:hover span{transform:translateX(4px)}.pie-enlaces a:hover,.migas a:hover{color:var(--dorado)}}
+
+/* Aviso Huellas de vida (temporal, diciembre 2026) */
+.aviso-hv{padding:40px 0 0;background:var(--bruma)}
+.aviso-hv-caja{display:flex;align-items:center;gap:22px;padding:16px 22px;background:#fff;border:1px solid rgba(74,107,90,.28);border-radius:24px;box-shadow:var(--sombra);text-decoration:none;color:inherit}
+.aviso-hv-caja img{width:96px;height:120px;object-fit:cover;border-radius:12px;flex:none}
+.aviso-hv-texto{display:flex;flex-direction:column;gap:4px;flex:1}
+.aviso-hv-texto strong{font-family:var(--display);font-weight:400;font-size:1.45rem;line-height:1.15}
+.aviso-hv-caja .btn{flex:none}
+@media (max-width:700px){.aviso-hv-caja{flex-direction:column;align-items:flex-start;text-align:left}.aviso-hv-caja img{width:72px;height:90px}.aviso-hv-caja .btn{width:100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -547,6 +556,15 @@ details p a{color:var(--verde);font-weight:600;text-underline-offset:4px;text-de
   </div>
 </div>
 
+<section class="aviso-hv claro" aria-label="Concurso Huellas de vida">
+  <div class="wrap">
+    <a class="aviso-hv-caja rv" href="/huellas-de-vida">
+      <img src="/huellas/huellas-de-vida-portada.webp" alt="Cartel del concurso Huellas de vida" width="120" height="150" loading="lazy" decoding="async">
+      <span class="aviso-hv-texto"><span class="ceja">Concurso de fotografía 2026</span><strong>Huellas de vida · Historias que nos unen</strong><span>Comparte la Navidad de una persona mayor especial para ti. Inscripciones hasta el 26 de diciembre; el público vota el 27.</span></span>
+      <span class="btn btn-verde">Cómo participar<span aria-hidden="true"> →</span></span>
+    </a>
+  </div>
+</section>
 <section class="bloque momentos claro" id="cuando">
   <div class="wrap">
     <div class="cabeza rv">
@@ -753,7 +771,7 @@ details p a{color:var(--verde);font-weight:600;text-underline-offset:4px;text-de
     <span>C. Benito Juárez 2da 1350, Zona Centro, 22000 Tijuana, B.C.</span>
     <span>Teléfono y WhatsApp: 664 386 8312</span>
     <span>Correo: drmanuelbustillos@gmail.com</span>
-    <nav class="pie-enlaces" aria-label="Más páginas"><a href="/geriatra-a-domicilio-tijuana">Geriatra a domicilio</a><a href="/valoracion-de-memoria-tijuana">Valoración de memoria</a><a href="/guia-prevenir-caidas">Prevenir caídas</a><a href="/guia-memoria-y-envejecimiento">Memoria y envejecimiento</a><a href="/guia-medicamentos">Medicamentos</a><a href="/guia-vacunas-personas-mayores">Vacunas</a><a href="/guia-osteoporosis">Osteoporosis</a><a href="/bitacoras-para-imprimir">Bitácoras para imprimir</a></nav>
+    <nav class="pie-enlaces" aria-label="Más páginas"><a href="/geriatra-a-domicilio-tijuana">Geriatra a domicilio</a><a href="/valoracion-de-memoria-tijuana">Valoración de memoria</a><a href="/guia-prevenir-caidas">Prevenir caídas</a><a href="/guia-memoria-y-envejecimiento">Memoria y envejecimiento</a><a href="/guia-medicamentos">Medicamentos</a><a href="/guia-vacunas-personas-mayores">Vacunas</a><a href="/guia-osteoporosis">Osteoporosis</a><a href="/bitacoras-para-imprimir">Bitácoras para imprimir</a><a href="/huellas-de-vida">Huellas de vida</a></nav>
     <span>Esta página es informativa y no sustituye una valoración médica.</span>
   </div>
 </footer>
