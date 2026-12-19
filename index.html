@@ -190,6 +190,8 @@ h3{font-size:1.4rem;line-height:1.2}
 @media(min-width:900px){.sobre .tarjeta{grid-template-columns:.7fr 1.3fr;gap:70px}}
 .sobre .huella{width:min(280px,62%);margin:0 auto;transition:transform 1.2s var(--ease-out)}
 .sobre p+p{margin-top:14px}
+.sobre .foto-dr{display:block;width:min(380px,100%);margin:0 auto}
+.sobre .foto-dr img{display:block;width:100%;height:auto;border-radius:28px;box-shadow:0 18px 40px rgba(46,70,58,.18)}
 .insignias{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
 .insignias li{padding:8px 16px;border-radius:999px;background:var(--bruma);color:var(--bosque);font-weight:500;font-size:.95rem;border:1px solid rgba(74,107,90,.3)}
 
@@ -649,7 +651,10 @@ details p a{color:var(--verde);font-weight:600;text-underline-offset:4px;text-de
 <section class="bloque sobre claro" id="sobre">
   <div class="wrap">
     <div class="tarjeta rv">
-      <svg class="huella verde" viewBox="0 0 600 765" role="img" aria-label="Huella dactilar en espiral, logotipo"><use href="#huella"/></svg>
+      <picture class="foto-dr">
+        <source type="image/webp" srcset="/dr-bustillos-720.webp 720w, /dr-bustillos-1080.webp 1080w" sizes="(min-width:900px) 380px, 82vw">
+        <img src="/dr-bustillos-1080.jpg" alt="Dr. Manuel Bustillos, médico geriatra, con bata blanca" width="1080" height="1445" loading="lazy" decoding="async">
+      </picture>
       <div>
         <h2>Dr. Manuel Bustillos, Médico Geriatra</h2>
         <p class="lead">Combino la consulta directa con la educación médica y la divulgación en redes, donde comparto evidencia actual en lenguaje claro.</p>
